@@ -8,10 +8,10 @@ Steady-state incompressible Reynolds-Averaged Navier–Stokes (RANS) investigati
 
 | Figure | Description |
 | :---: | :--- |
-| ![Velocity Slice](renders/cirno_velocity_slice.png) | **Centerline Velocity Magnitude ($\lvert U \rvert$) Slice** — Symmetry plane (`y = 0`) showing flow acceleration over the bow and the low-velocity recirculation wake downstream. |
-| ![Streamlines Front](renders/cirno_streamlines_front.png) | **3D Streamlines** — `418` fourth-order Runge–Kutta streamlines colored by velocity magnitude (`0–26 m/s`). |
-| ![Streamlines Side](renders/cirno_streamlines.png) | **3D Streamlines** — Streamwise flow deflection and wake shear layer along the specimen centerline. |
-| ![Specimen Preview](renders/cirno_preview.png) | **Scanned Specimen Geometry** — Textured views of the aligned Cirno Fumo 3D scan (`0.20 m` height). |
+| ![Velocity Slice](renders/cirno_velocity_slice.png) | **Fig. 1.** *Symmetry-plane velocity magnitude ($\lvert U \rvert$) contour at $y = 0$.* Incoming freestream flow ($20.0\text{ m/s}$) decelerates abruptly against the anterior facial surface, establishing a prominent stagnation zone. Strong flow acceleration ($\lvert U \rvert \approx 26\text{ m/s}$) occurs directly over the crown and hair ribbon, followed by premature boundary-layer separation and an expansive low-velocity recirculation wake ($\lvert U \rvert < 5\text{ m/s}$) extending downstream beyond $2.5\,l_{\text{ref}}$. |
+| ![Streamlines Front](renders/cirno_streamlines_front.png) | **Fig. 2.** *Three-dimensional streamline ensemble (`418` RK4 trajectories) colored by local speed.* Flow exhibits marked lateral and vertical deflection around the blunt cranial geometry, concentrating shear energy along the outer perimeter of the dorsal ribbon assembly. Notably, the specimen maintains zero measurable lift ($C_l = 0.0032$) and an entirely unperturbed demeanor under $72\text{ km/h}$ dynamic loading. |
+| ![Streamlines Side](renders/cirno_streamlines.png) | **Fig. 3.** *Streamwise trajectory deflection along the specimen centerline.* Parallel freestream filaments compress rapidly upon encountering the leading edge before diverging over the high-curvature ribbon tip, producing an elevated shear layer that drives the dominant pressure-drag contribution ($99.6\%$ of total $C_d = 0.7686$). Minimal underbody clearance suppresses ground-effect recovery beneath the seated base. |
+| ![Specimen Preview](renders/cirno_preview.png) | **Fig. 4.** *Unmodified reference surface geometry of the $0.20\text{ m}$ seated test specimen.* Multi-angle photometric scan prior to wind-tunnel alignment ($+35^\circ$ yaw adjustment about $+Z$, normalized to $z = 0$), preserving native surface-textile creases and decorative appendages relevant to bluff-body separation behavior. |
 
 ---
 

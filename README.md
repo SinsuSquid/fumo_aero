@@ -9,9 +9,9 @@ Steady-state incompressible Reynolds-Averaged Navier–Stokes (RANS) investigati
 | Figure | Description |
 | :---: | :--- |
 | ![Velocity Slice](renders/cirno_velocity_slice.png) | **Centerline Velocity Magnitude ($\lvert U \rvert$) Slice** — Symmetry plane (`y = 0`) showing flow acceleration over the bow and the low-velocity recirculation wake downstream. |
-| ![Streamlines Front](renders/cirno_streamlines_front.png) | **3D Streamlines (Front 3/4 View)** — `418` fourth-order Runge–Kutta streamlines colored by velocity magnitude (`0–26 m/s`). |
-| ![Streamlines Side](renders/cirno_streamlines.png) | **3D Streamlines (Side Profile)** — Streamwise flow deflection and wake shear layer along the specimen centerline. |
-| ![Specimen Preview](renders/cirno_preview.png) | **Scanned Specimen Geometry** — Front and 3/4 textured views of the aligned Cirno Fumo 3D scan (`0.20 m` height). |
+| ![Streamlines Front](renders/cirno_streamlines_front.png) | **3D Streamlines** — `418` fourth-order Runge–Kutta streamlines colored by velocity magnitude (`0–26 m/s`). |
+| ![Streamlines Side](renders/cirno_streamlines.png) | **3D Streamlines** — Streamwise flow deflection and wake shear layer along the specimen centerline. |
+| ![Specimen Preview](renders/cirno_preview.png) | **Scanned Specimen Geometry** — Textured views of the aligned Cirno Fumo 3D scan (`0.20 m` height). |
 
 ---
 

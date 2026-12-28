@@ -1,4 +1,4 @@
-# Aerodynamic Characterization of a Seated Plush Specimen (`fumo_aero`)
+# Aerodynamic Characterization of a Fluid-mechanics Unified Model Object (FUMO)
 
 ![Animated Velocity-Colored Streamlines](renders/cirno_streamlines.gif)
 

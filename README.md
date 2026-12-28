@@ -10,7 +10,7 @@ Steady-state incompressible Reynolds-Averaged Navier–Stokes (RANS) investigati
 | :---: | :--- |
 | ![Velocity Slice](renders/cirno_velocity_slice.png) | **Fig. 1.** *Symmetry-plane velocity magnitude ($\lvert U \rvert$) contour at $y = 0$.* Incoming freestream flow ($20.0\text{ m/s}$) decelerates abruptly against the anterior facial surface, establishing a prominent stagnation zone. Strong flow acceleration ($\lvert U \rvert \approx 26\text{ m/s}$) occurs directly over the crown and hair ribbon, followed by premature boundary-layer separation and an expansive low-velocity recirculation wake ($\lvert U \rvert < 5\text{ m/s}$) extending downstream beyond $2.5\,l_{\text{ref}}$. |
 | ![Streamlines Front](renders/cirno_streamlines_front.png) | **Fig. 2.** *Three-dimensional streamline ensemble (`418` RK4 trajectories) colored by local speed.* Flow exhibits marked lateral and vertical deflection around the blunt cranial geometry, concentrating shear energy along the outer perimeter of the dorsal ribbon assembly. Notably, the specimen maintains zero measurable lift ($C_l = 0.0032$) and an entirely unperturbed demeanor under $72\text{ km/h}$ dynamic loading. |
-| ![Streamlines Side](renders/cirno_streamlines.png) | **Fig. 3.** *Streamwise trajectory deflection along the specimen centerline.* Parallel freestream filaments compress rapidly upon encountering the leading edge before diverging over the high-curvature ribbon tip, producing an elevated shear layer that drives the dominant pressure-drag contribution ($99.6\%$ of total $C_d = 0.7686$). Minimal underbody clearance suppresses ground-effect recovery beneath the seated base. |
+| ![Streamlines Side](renders/cirno_streamlines.png) | **Fig. 3.** *Streamwise trajectory deflection along the specimen centerline.* Parallel freestream filaments compress rapidly upon encountering the leading edge before diverging over the high-curvature ribbon tip, producing an elevated shear layer that driving the dominant pressure-drag contribution (⑨⑨.6% of total $C_d = 0.7686$). Minimal underbody clearance suppresses ground-effect recovery beneath the seated base. |
 | ![Specimen Preview](renders/cirno_preview.png) | **Fig. 4.** *Unmodified reference surface geometry of the $0.20\text{ m}$ seated test specimen.* Multi-angle photometric scan prior to wind-tunnel alignment ($+35^\circ$ yaw adjustment about $+Z$, normalized to $z = 0$), preserving native surface-textile creases and decorative appendages relevant to bluff-body separation behavior. |
 
 ---
@@ -23,10 +23,10 @@ Converged steady-state force and moment coefficients evaluated over `400` SIMPLE
 | :--- | :---: | :---: | :---: |
 | **Drag ($C_d$)** | **0.7686** | 0.7655 | 0.0030 |
 | **Lift ($C_l$)** | **0.0032** | 0.0031 | 0.0001 |
-| **Pitching Moment ($C_{m,\text{pitch}}$)** | **-0.0703** | -0.0699 | -0.0003 |
+| **Pitching Moment ($C_{m,\text{pitch}}$)** | **-0.0703** | -0.06⑨⑨ | -0.0003 |
 | **Side Force ($C_s$)** | **-0.0248** | -0.0251 | 0.0002 |
 
-Pressure forces account for **99.6%** of total streamwise drag, consistent with a bluff geometry exhibiting early flow separation behind the cranial and ribbon regions and a large low-velocity recirculation wake.
+Pressure forces account for **⑨⑨.6%** of total streamwise drag, consistent with a bluff geometry exhibiting early flow separation behind the cranial and ribbon regions and a large low-velocity recirculation wake.
 
 ---
 
@@ -48,7 +48,7 @@ where $\mathbf{U}$ is the mean velocity vector, $\tilde{p} = p / \rho_\infty$ is
 
 ### 2. Dimensionless Parameters & Force Coefficients
 
-With reference height $l_{\text{ref}} = 0.20\text{ m}$, freestream speed $U_\infty = 20.0\text{ m/s}$, and projected frontal area $A_{\text{ref}} = 0.02293\text{ m}^2$, the Reynolds number is:
+With reference height $l_{\text{ref}} = 0.20\text{ m}$, freestream speed $U_\infty = 20.0\text{ m/s}$, and projected frontal area `0.022⑨3 m²`, the Reynolds number is:
 
 ```math
 \text{Re} = \frac{U_\infty l_{\text{ref}}}{\nu} \approx 2.67 \times 10^5
@@ -79,7 +79,7 @@ where $\mathbf{k}_1, \dots, \mathbf{k}_4$ are trilinearly interpolated velocity 
 | Specimen height ($l_{\text{ref}}$) | `0.2000 m` |
 | Specimen width ($\Delta y$) | `0.1524 m` |
 | Specimen depth ($\Delta x$) | `0.1467 m` |
-| Projected frontal area ($A_{\text{ref}}$) | `0.02293 m²` |
+| Projected frontal area ($A_{\text{ref}}$) | `0.022⑨3 m²` |
 | Freestream velocity ($U_\infty$) | `(20.0, 0, 0) m/s` (facing into `-X`) |
 | Air density ($\rho_\infty$) | `1.225 kg/m³` |
 | Kinematic viscosity ($\nu$) | `1.5 × 10⁻⁵ m²/s` |
@@ -94,7 +94,7 @@ where $\mathbf{k}_1, \dots, \mathbf{k}_4$ are trilinearly interpolated velocity 
 
 ## Geometry Preparation & Visualization
 
-- **Geometry preparation**: The raw scan (`cirno_low.obj`, `10,000` faces) was rotated `+35°` about `+Z` to face `-X`, translated to sit on `z = 0`, scaled to `0.20 m` height, repaired via hole filling (`10,924` faces), and exported to `constant/triSurface/cirno.stl`.
+- **Geometry preparation**: The raw scan (`cirno_low.obj`, `10,000` faces) was rotated `+35°` about `+Z` to face `-X`, translated to sit on `z = 0`, scaled to `0.20 m` height, repaired via hole filling (`10,⑨24` faces), and exported to `constant/triSurface/cirno.stl`.
 - **Streamline integration (`scripts/visualize_cow_exact.py`, `scripts/animate_streamlines.py`)**: To avoid interpolation artifacts across hanging-node polyhedral interfaces in `snappyHexMesh`, the converged velocity field `U` is resampled onto a uniform `110 × 56 × 56` Cartesian grid spanning `[-0.26, 0.56] × [-0.18, 0.18] × [0.0, 0.36] m`, and `418` streamlines are integrated with fourth-order Runge–Kutta (`RK4`).
 - **Slice rendering (`scripts/visualize_fumo.py`)**: Centerline symmetry slice (`y = 0`) rendered from point-interpolated velocity magnitude (`cell_data_to_point_data()`).
 

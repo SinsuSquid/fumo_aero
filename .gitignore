@@ -1,0 +1,20 @@
+# OpenFOAM time & parallel processor dirs (keep 0/)
+[1-9]*
+0.[0-9]*
+processor*
+postProcessing/
+dynamicCode/
+constant/polyMesh/
+constant/extendedFeatureEdgeMesh/
+case.foam
+*.log
+log.*
+
+# Local environment and raw source archives
+.venv/
+__pycache__/
+*.pyc
+*.zip
+*.rar
+model/
+*.mp4

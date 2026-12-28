@@ -118,6 +118,12 @@ touch case.foam
 
 ---
 
+## Future Work
+
+- **Hypersonic Regime ($\text{Ma} =$ ⑨)**: Compressible shock-capturing simulation via `rhoCentralFoam` to characterize detached bow-shock standoff distance, shock–ribbon interaction, and stagnation-point thermal loads on the specimen.
+
+---
+
 ## Credits & Attribution
 
 - **3D Scan**: [Project Cirno Fumo 3D Scan](https://sketchfab.com/3d-models/project-cirno-fumo-3d-scan-efd2a7f4dbf048c1a18438db7f86c4b9) on Sketchfab

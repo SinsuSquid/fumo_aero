@@ -31,6 +31,48 @@ Pressure forces account for **99.6%** of total streamwise drag, consistent with 
 
 ---
 
+## Scientific Method
+
+### 1. Governing Equations (Steady Incompressible RANS)
+
+Airflow around the specimen is modeled as steady, incompressible, Newtonian flow at kinematic viscosity $\nu = 1.5 \times 10^{-5}\text{ m}^2/\text{s}$ and density $\rho_\infty = 1.225\text{ kg/m}^3$. The Reynolds-Averaged Navier–Stokes (RANS) continuity and momentum equations solved by `simpleFoam` are:
+
+```math
+\nabla \cdot \mathbf{U} = 0
+```
+
+```math
+(\mathbf{U} \cdot \nabla)\mathbf{U} = -\nabla \tilde{p} + \nabla \cdot \left[(\nu + \nu_t)\left(\nabla \mathbf{U} + (\nabla \mathbf{U})^T\right)\right]
+```
+
+where $\mathbf{U}$ is the mean velocity vector, $\tilde{p} = p / \rho_\infty$ is kinematic pressure, and $\nu_t$ is the eddy viscosity predicted by the $k\text{-}\omega$ SST turbulence closure.
+
+### 2. Dimensionless Parameters & Force Coefficients
+
+With reference height $l_{\text{ref}} = 0.20\text{ m}$, freestream speed $U_\infty = 20.0\text{ m/s}$, and projected frontal area $A_{\text{ref}} = 0.02293\text{ m}^2$, the Reynolds number is:
+
+```math
+\text{Re} = \frac{U_\infty l_{\text{ref}}}{\nu} \approx 2.67 \times 10^5
+```
+
+Streamwise drag ($C_d$) and vertical lift ($C_l$) coefficients are computed by integrating pressure and viscous wall stresses over the specimen surface $S$:
+
+```math
+C_d = \frac{F_x}{\frac{1}{2}\rho_\infty U_\infty^2 A_{\text{ref}}}, \qquad C_l = \frac{F_z}{\frac{1}{2}\rho_\infty U_\infty^2 A_{\text{ref}}}
+```
+
+### 3. Streamline Integration (RK4 on Uniform Cartesian Grid)
+
+To eliminate interpolation discontinuities across hanging-node polyhedral interfaces in `snappyHexMesh`, the converged velocity field $\mathbf{U}$ is resampled onto a uniform `110 × 56 × 56` Cartesian lattice. Each streamline trajectory $\mathbf{x}(t)$ satisfies $\frac{d\mathbf{x}}{dt} = \mathbf{U}(\mathbf{x})$ and is integrated using the classical fourth-order Runge–Kutta scheme ($\Delta t = 2.5 \times 10^{-4}\text{ s}$):
+
+```math
+\mathbf{x}_{n+1} = \mathbf{x}_n + \frac{\Delta t}{6}\left(\mathbf{k}_1 + 2\mathbf{k}_2 + 2\mathbf{k}_3 + \mathbf{k}_4\right)
+```
+
+where $\mathbf{k}_1, \dots, \mathbf{k}_4$ are trilinearly interpolated velocity evaluations across the step interval.
+
+---
+
 ## Reference Parameters & Domain Setup
 
 | Parameter | Value |

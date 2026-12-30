@@ -127,5 +127,4 @@ touch case.foam
 
 ## Credits & Attribution
 
-- **3D Scan**: [Project Cirno Fumo 3D Scan](https://sketchfab.com/3d-models/project-cirno-fumo-3d-scan-efd2a7f4dbf048c1a18438db7f86c4b9) on Sketchfab
-- **Reference Case**: Derived from [`SinsuSquid/blahaj_aero`](https://github.com/SinsuSquid/blahaj_aero)
+- **3D Scan**: [東方 Project Cirno Fumo 3D Scan](https://sketchfab.com/3d-models/project-cirno-fumo-3d-scan-efd2a7f4dbf048c1a18438db7f86c4b9) on Sketchfab

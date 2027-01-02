@@ -2,7 +2,7 @@
 
 ![Animated Velocity-Colored Streamlines](renders/cirno_streamlines.gif)
 
-**[360° Orbit Animation (YouTube, 1080p)](https://youtu.be/3UEXPN1tkU8)**
+**[360° Orbit Animation (YouTube)](https://youtu.be/3UEXPN1tkU8)**
 
 Steady-state incompressible Reynolds-Averaged Navier–Stokes (RANS) investigation of external airflow around a 3D-scanned **Cirno Fumo** plush geometry, performed with **OpenFOAM v2512** (`simpleFoam`, $k\text{-}\omega$ SST turbulence closure) and post-processed in **PyVista**.
 
